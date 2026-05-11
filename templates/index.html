@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Spam Detector</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>📩 AI Spam Detector</h1>
+    <p class="subtitle">Check if your message is spam & know its type</p>
+
+    <textarea id="message" placeholder="Enter your SMS or Email here..."></textarea>
+
+    <button onclick="checkSpam()">🔍 Analyze Message</button>
+
+    <div id="output" class="hidden">
+        <h2 id="result"></h2>
+        <h3 id="type"></h3>
+        <p id="description"></p>
+    </div>
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
